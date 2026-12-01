@@ -1,0 +1,10 @@
+# Test fixtures in the initial export (13cd6e9). Checked 2026-12-02: none equals a live
+# credential. The Asana values are placeholder ids, the others invented test tokens.
+# The scan covers full history, so editing the files would not clear these; new
+# findings still fail CI.
+13cd6e934fc6bf05e0833c166d52cf44024a152a:src/tests/asana-config.test.ts:asana-client-id:74
+13cd6e934fc6bf05e0833c166d52cf44024a152a:src/tests/asana-config.test.ts:asana-client-id:75
+13cd6e934fc6bf05e0833c166d52cf44024a152a:src/tests/redact.test.ts:generic-api-key:40
+13cd6e934fc6bf05e0833c166d52cf44024a152a:src/tests/stt-backends.test.ts:generic-api-key:33
+13cd6e934fc6bf05e0833c166d52cf44024a152a:src/tests/stt-backends.test.ts:generic-api-key:128
+13cd6e934fc6bf05e0833c166d52cf44024a152a:src/tests/stt-backends.test.ts:generic-api-key:133
