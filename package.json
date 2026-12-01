@@ -55,7 +55,6 @@
     "@protobuf-ts/runtime": "^2.11.1",
     "@xterm/addon-serialize": "^0.14.0",
     "@xterm/headless": "^6.0.0",
-    "ansi-to-image": "^1.0.0",
     "better-sqlite3": "^11.6.0",
     "chalk": "^5.4.0",
     "commander": "^13.0.0",
@@ -69,7 +68,6 @@
     "sqlite-vec": "^0.1.7-alpha.2",
     "strip-ansi": "^7.1.2",
     "telegram": "^2.26.22",
-    "terminal-screenshot": "^1.1.0",
     "uuid": "^9.0.1",
     "ws": "^8.19.0",
     "zod": "^4.3.5"
