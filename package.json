@@ -64,7 +64,7 @@
     "node-pty": "^1.1.0",
     "p-queue": "^9.0.1",
     "react": "^19.2.3",
-    "screenshot-desktop": "^1.15.3",
+    "screenshot-desktop": "^1.15.8",
     "sqlite-vec": "^0.1.7-alpha.2",
     "strip-ansi": "^7.1.2",
     "telegram": "^2.26.22",
